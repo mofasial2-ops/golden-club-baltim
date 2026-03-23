@@ -1,0 +1,33 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&family=Inter:wght@400;500;600;700&display=swap');
+
+@theme {
+  --font-sans: "Inter", "Cairo", ui-sans-serif, system-ui, sans-serif;
+  --font-arabic: "Cairo", sans-serif;
+  --color-gold: #c5a059;
+  --color-gold-light: #e2c28a;
+  --color-gold-dark: #a68342;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-black text-white;
+}
+
+.arabic-text {
+  font-family: var(--font-arabic);
+  direction: rtl;
+}
+
+.gold-gradient {
+  background: linear-gradient(135deg, #c5a059 0%, #e2c28a 50%, #a68342 100%);
+}
+
+.gold-text-gradient {
+  background: linear-gradient(135deg, #c5a059 0%, #e2c28a 50%, #a68342 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
